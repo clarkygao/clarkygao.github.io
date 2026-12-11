@@ -34,9 +34,9 @@ details{border-top:1px solid var(--line);padding-top:12px;margin-top:12px}summar
 </div></div>
 <div class="panel"><h2>2. Savings and investment accounts</h2><p class="sub">Enter balances available at the start of the projection.</p>
 <div class="grid">
-<div class="field"><label for="rrsp">RRSP / RRIF balance</label><input id="rrsp" type="number" min="0" step="1000" value="800000"></div>
-<div class="field"><label for="tfsa">TFSA balance</label><input id="tfsa" type="number" min="0" step="1000" value="150000"></div>
-<div class="field"><label for="nonreg">Non-registered investments / cash</label><input id="nonreg" type="number" min="0" step="1000" value="250000"></div>
+<div class="field"><label for="rrsp">RRSP / RRIF balance</label><input id="rrsp" type="number" min="0" step="10000" value="1000000"></div>
+<div class="field"><label for="tfsa">TFSA balance</label><input id="tfsa" type="number" min="0" step="10000" value="200000"></div>
+<div class="field"><label for="nonreg">Non-registered investments / cash</label><input id="nonreg" type="number" min="0" step="100000" value="4000000"></div>
 <div class="field"><label for="return">Average annual investment return (%)</label><input id="return" type="number" min="-20" max="25" step=".1" value="4.5"></div>
 <div class="field"><label for="taxable">Taxable portion of non-registered withdrawals (%)</label><input id="taxable" type="number" min="0" max="100" step="5" value="50"></div>
 <div class="field"><label for="order">Withdrawal order</label><select id="order"><option value="rrsp">RRSP/RRIF → Non-registered → TFSA</option><option value="nonreg">Non-registered → RRSP/RRIF → TFSA</option><option value="tfsa">TFSA → Non-registered → RRSP/RRIF</option></select></div>
