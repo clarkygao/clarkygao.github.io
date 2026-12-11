@@ -152,7 +152,7 @@ function simulate(){
  else{st.className='status warn';st.textContent='The model shows a spending shortfall in one or more later years. Review the annual projection.'}
  $('projection').innerHTML=rows.map(r=>'<tr><td>'+r.age+'</td><td>'+money(r.draw)+'</td><td>'+money(r.tax)+'</td><td>'+money(r.net)+'</td><td>'+money(r.portfolio)+'</td></tr>').join('');
 }
-const defaults={age:60,years:35,target:150000,inflation:2,rrsp:800000,tfsa:150000,nonreg:250000,return:4.5,taxable:50,cpp:16000,oas:9000,other:0,startGov:65,taxRate:25,minRRIF:5.28};
+const defaults={age:60,years:35,target:160000,inflation:2,rrsp:800000,tfsa:150000,nonreg:250000,return:4.5,taxable:50,cpp:16000,oas:9000,other:0,startGov:65,taxRate:25,minRRIF:5.28};
 document.querySelectorAll('input,select').forEach(e=>e.addEventListener('input',simulate));
 $('print').onclick=()=>window.print();
 $('reset').onclick=()=>{Object.entries(defaults).forEach(([k,v])=>$(k).value=v);simulate()};
